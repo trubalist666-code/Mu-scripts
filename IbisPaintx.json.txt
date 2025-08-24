@@ -1,0 +1,8 @@
+let obj = {
+    "status": "success",
+    "response": {
+        "subscription_status": "active",
+        "expire_date": 1741007726000 // Будущая дата
+    }
+};
+$done({ response: { body: JSON.stringify(obj), status: 200 } });
